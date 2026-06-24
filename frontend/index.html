@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Escorts Kubota | Automation Warranty Claim Program</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar">
+        <div class="brand-block">
+          <img class="brand-logo" src="/assets/Kubota-Logo.svg.png" alt="Kubota logo" />
+          <div>
+            <h1>Escorts Kubota</h1>
+            <p>Automation Warranty Claim Program</p>
+          </div>
+        </div>
+
+        <nav class="nav-list" aria-label="Primary">
+          <button class="nav-item active" type="button" data-page-target="claim-intake">Claim Intake</button>
+          <button class="nav-item" type="button" data-page-target="ocr-verification">OCR Verification</button>
+          <button class="nav-item" type="button" data-page-target="warranty-records">Warranty Records</button>
+          <button class="nav-item" type="button" data-page-target="claim-history">Claim History</button>
+        </nav>
+
+        <div class="system-card">
+          <span class="status-dot"></span>
+          <div>
+            <strong>Backend pipeline</strong>
+            <p>OCR, CNN, CSV warranty lookup</p>
+          </div>
+        </div>
+      </aside>
+
+      <section class="workspace">
+        <header class="topbar">
+          <div>
+            <span class="eyebrow">Warranty Operations</span>
+            <h2>Product Claim Verification</h2>
+          </div>
+          <div class="topbar-actions">
+            <img src="/assets/ESCORTS.NS.png" alt="Escorts logo" />
+            <span>Claim Desk</span>
+          </div>
+        </header>
+
+        <section class="page-view active" id="claim-intake">
+          <div class="content-grid">
+            <section class="claim-panel">
+              <div class="section-title">
+                <span>01</span>
+                <div>
+                  <h3>Upload Claim File</h3>
+                  <p>Enter a user ID and upload the image to match the user, product, warranty, and model pipeline.</p>
+                </div>
+              </div>
+
+              <label class="upload-zone" for="claimImage" id="uploadZone">
+                <input id="claimImage" type="file" accept="image/*" />
+                <div class="upload-empty" id="uploadEmpty">
+                  <span class="upload-icon">+</span>
+                  <strong>Choose image</strong>
+                  <small>JPG, PNG, JPEG</small>
+                </div>
+                <img id="previewImage" alt="Uploaded claim preview" hidden />
+              </label>
+
+              <div class="field-group">
+                <label for="userId">User ID</label>
+                <input id="userId" type="text" placeholder="Example: U039" autocomplete="off" />
+              </div>
+
+              <div class="field-group">
+                <label for="purchaseId">Purchase ID</label>
+                <input id="purchaseId" type="text" placeholder="Example: P011" autocomplete="off" />
+              </div>
+
+              <button class="primary-action" id="checkClaim" type="button">Run OCR Verification</button>
+            </section>
+
+            <section class="result-panel" aria-live="polite">
+              <div class="section-title">
+                <span>02</span>
+                <div>
+                  <h3>Verification Result</h3>
+                  <p>User, product, warranty, OCR, and model-pipeline result.</p>
+                </div>
+              </div>
+
+              <div class="result-state empty" id="resultState">
+                <strong>Waiting for claim details</strong>
+                <p>Upload an image and enter a user ID to show the matching user record.</p>
+              </div>
+
+              <div class="result-details" id="resultDetails" hidden>
+                <div class="decision-banner active" id="decisionBanner">
+                  <span>OCR Verification</span>
+                  <strong>User record matched.</strong>
+                </div>
+
+                <div class="details-grid">
+                  <div>
+                    <span>User ID</span>
+                    <strong id="resultUser">-</strong>
+                  </div>
+                  <div>
+                    <span>Customer</span>
+                    <strong id="customerName">-</strong>
+                  </div>
+                  <div>
+                    <span>Email</span>
+                    <strong id="customerEmail">-</strong>
+                  </div>
+                  <div>
+                    <span>Phone</span>
+                    <strong id="customerPhone">-</strong>
+                  </div>
+                  <div>
+                    <span>Product ID</span>
+                    <strong id="productId">-</strong>
+                  </div>
+                  <div>
+                    <span>Model</span>
+                    <strong id="modelName">-</strong>
+                  </div>
+                  <div>
+                    <span>Category</span>
+                    <strong id="category">-</strong>
+                  </div>
+                  <div>
+                    <span>Purchase Date</span>
+                    <strong id="purchaseDate">-</strong>
+                  </div>
+                  <div>
+                    <span>Warranty Up To</span>
+                    <strong id="warrantyEnd">-</strong>
+                  </div>
+                  <div>
+                    <span>Warranty Period</span>
+                    <strong id="warrantyPeriod">-</strong>
+                  </div>
+                </div>
+
+                <div class="ocr-summary" id="ocrSummary"></div>
+
+                <div class="pipeline-list">
+                  <div><span class="check"></span> Image uploaded for OCR verification</div>
+                  <div><span class="check"></span> User ID matched with warranty CSV records</div>
+                  <div><span class="check"></span> Product model checked against model pipeline data</div>
+                  <div><span class="check"></span> Product image checked for visible damage</div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="page-view" id="ocr-verification" hidden>
+          <section class="result-panel full-panel" aria-live="polite">
+            <div class="section-title">
+              <span>01</span>
+              <div>
+                <h3>OCR Verification</h3>
+                <p>Latest OCR verification result from the uploaded image and user ID.</p>
+              </div>
+            </div>
+            <div class="result-state" id="ocrPageState">
+              <strong>No OCR result yet</strong>
+              <p>Run verification from Claim Intake to show the user record here.</p>
+            </div>
+          </section>
+        </section>
+
+        <section class="page-view" id="warranty-records" hidden>
+          <section class="result-panel full-panel" aria-live="polite">
+            <div class="section-title">
+              <span>01</span>
+              <div>
+                <h3>Warranty Records</h3>
+                <p>User, purchase, product, and warranty period matched by user ID.</p>
+              </div>
+            </div>
+            <div class="result-state" id="warrantyPageState">
+              <strong>No user selected</strong>
+              <p>Enter a user ID in Claim Intake to load the customer record.</p>
+            </div>
+          </section>
+        </section>
+
+        <section class="page-view" id="claim-history" hidden>
+          <section class="result-panel full-panel" aria-live="polite">
+            <div class="section-title">
+              <span>01</span>
+              <div>
+                <h3>Claim History</h3>
+                <p>Recent verification searches from this browser session.</p>
+              </div>
+            </div>
+            <div class="result-state" id="historyPageState">
+              <strong>No claim history</strong>
+              <p>Completed user-ID checks will appear here.</p>
+            </div>
+          </section>
+        </section>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

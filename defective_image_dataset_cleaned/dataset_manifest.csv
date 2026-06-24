@@ -1,0 +1,436 @@
+image_path,label,width,height
+train\defective\tv44_aug_5.jpg,defective,224,224
+train\defective\tv10_aug_4.jpg,defective,224,224
+train\defective\tv8_aug_4.jpg,defective,224,224
+train\defective\tv4_aug_1.jpg,defective,224,224
+train\defective\tv39_aug_3.jpg,defective,224,224
+train\defective\tv24_aug_4.jpg,defective,224,224
+train\defective\tv22.jpg,defective,224,224
+train\defective\tv11_aug_2.jpg,defective,224,224
+train\defective\tv10_aug_5.jpg,defective,224,224
+train\defective\tv46.jpg,defective,224,224
+train\defective\tv45_aug_4.jpg,defective,224,224
+train\defective\tv31_aug_5.jpg,defective,224,224
+train\defective\tv46_aug_1.jpg,defective,224,224
+train\defective\tv39_aug_2.jpg,defective,224,224
+train\defective\tv27_aug_1.jpg,defective,224,224
+train\defective\tv26_aug_1.jpg,defective,224,224
+train\defective\tv22_aug_5.jpg,defective,224,224
+train\defective\tv18_aug_1.jpg,defective,224,224
+train\defective\tv28.jpg,defective,224,224
+train\defective\tv2_aug_5.jpg,defective,224,224
+train\defective\tv34_aug_4.jpg,defective,224,224
+train\defective\tv2_aug_2.jpg,defective,224,224
+train\defective\tv41_aug_1.jpg,defective,224,224
+train\defective\tv17_aug_5.jpg,defective,224,224
+train\defective\tv26_aug_3.jpg,defective,224,224
+train\defective\tv46_aug_5.jpg,defective,224,224
+train\defective\tv42_aug_1.jpg,defective,224,224
+train\defective\tv40_aug_4.jpg,defective,224,224
+train\defective\tv30_aug_5.jpg,defective,224,224
+train\defective\tv39_aug_1.jpg,defective,224,224
+train\defective\tv7.jpg,defective,224,224
+train\defective\tv37_aug_2.jpg,defective,224,224
+train\defective\tv46_aug_4.jpg,defective,224,224
+train\defective\tv1_aug_5.jpg,defective,224,224
+train\defective\tv16_aug_5.jpg,defective,224,224
+train\defective\tv2_aug_3.jpg,defective,224,224
+train\defective\tv34_aug_2.jpg,defective,224,224
+train\defective\tv22_aug_3.jpg,defective,224,224
+train\defective\tv15_aug_3.jpg,defective,224,224
+train\defective\tv27_aug_4.jpg,defective,224,224
+train\defective\tv33_aug_5.jpg,defective,224,224
+train\defective\tv43_aug_3.jpg,defective,224,224
+train\defective\tv33.jpg,defective,224,224
+train\defective\tv15_aug_1.jpg,defective,224,224
+train\defective\tv6_aug_1.jpg,defective,224,224
+train\defective\tv21_aug_5.jpg,defective,224,224
+train\defective\tv40_aug_1.jpg,defective,224,224
+train\defective\tv8_aug_5.jpg,defective,224,224
+train\defective\tv21.jpg,defective,224,224
+train\defective\tv10_aug_2.jpg,defective,224,224
+train\defective\tv31.jpg,defective,224,224
+train\defective\tv17_aug_2.jpg,defective,224,224
+train\defective\tv1_aug_1.jpg,defective,224,224
+train\defective\tv6_aug_3.jpg,defective,224,224
+train\defective\tv2.jpg,defective,224,224
+train\defective\tv29_aug_3.jpg,defective,224,224
+train\defective\tv39_aug_5.jpg,defective,224,224
+train\defective\tv32_aug_1.jpg,defective,224,224
+train\defective\tv16.jpg,defective,224,224
+train\defective\tv5_aug_5.jpg,defective,224,224
+train\defective\tv44_aug_1.jpg,defective,224,224
+train\defective\tv10_aug_3.jpg,defective,224,224
+train\defective\tv30_aug_1.jpg,defective,224,224
+train\defective\tv44_aug_2.jpg,defective,224,224
+train\defective\tv8_aug_1.jpg,defective,224,224
+train\defective\tv9_aug_5.jpg,defective,224,224
+train\defective\tv42_aug_5.jpg,defective,224,224
+train\defective\tv26.jpg,defective,224,224
+train\defective\tv18_aug_2.jpg,defective,224,224
+train\defective\tv3_aug_5.jpg,defective,224,224
+train\defective\tv26_aug_2.jpg,defective,224,224
+train\defective\tv25_aug_3.jpg,defective,224,224
+train\defective\tv14_aug_2.jpg,defective,224,224
+train\defective\tv3_aug_1.jpg,defective,224,224
+train\defective\tv38_aug_5.jpg,defective,224,224
+train\defective\tv38_aug_2.jpg,defective,224,224
+train\defective\tv13_aug_2.jpg,defective,224,224
+train\defective\tv20_aug_3.jpg,defective,224,224
+train\defective\tv19_aug_5.jpg,defective,224,224
+train\defective\tv28_aug_5.jpg,defective,224,224
+train\defective\tv45_aug_3.jpg,defective,224,224
+train\defective\tv39_aug_4.jpg,defective,224,224
+train\defective\tv5_aug_4.jpg,defective,224,224
+train\defective\tv41_aug_4.jpg,defective,224,224
+train\defective\tv23.jpg,defective,224,224
+train\defective\tv11_aug_3.jpg,defective,224,224
+train\defective\tv20_aug_5.jpg,defective,224,224
+train\defective\tv23_aug_4.jpg,defective,224,224
+train\defective\tv11.jpg,defective,224,224
+train\defective\tv14_aug_5.jpg,defective,224,224
+train\defective\tv9_aug_3.jpg,defective,224,224
+train\defective\tv17_aug_3.jpg,defective,224,224
+train\defective\tv36_aug_4.jpg,defective,224,224
+train\defective\tv3.jpg,defective,224,224
+train\defective\tv38_aug_4.jpg,defective,224,224
+train\defective\tv38_aug_3.jpg,defective,224,224
+train\defective\tv21_aug_3.jpg,defective,224,224
+train\defective\tv29_aug_2.jpg,defective,224,224
+train\defective\tv33_aug_2.jpg,defective,224,224
+train\defective\tv25_aug_2.jpg,defective,224,224
+train\defective\tv42_aug_3.jpg,defective,224,224
+train\defective\tv9_aug_2.jpg,defective,224,224
+train\defective\tv40_aug_3.jpg,defective,224,224
+train\defective\tv8.jpg,defective,224,224
+train\defective\tv13.jpg,defective,224,224
+train\defective\tv41.jpg,defective,224,224
+train\defective\tv21_aug_4.jpg,defective,224,224
+train\defective\tv9_aug_1.jpg,defective,224,224
+train\defective\tv22_aug_2.jpg,defective,224,224
+train\defective\tv26_aug_4.jpg,defective,224,224
+train\defective\tv16_aug_1.jpg,defective,224,224
+train\defective\tv35_aug_1.jpg,defective,224,224
+train\defective\tv7_aug_5.jpg,defective,224,224
+train\defective\tv7_aug_2.jpg,defective,224,224
+train\defective\tv43_aug_2.jpg,defective,224,224
+train\defective\tv13_aug_3.jpg,defective,224,224
+train\defective\tv30_aug_2.jpg,defective,224,224
+train\defective\tv30.jpg,defective,224,224
+train\defective\tv15_aug_2.jpg,defective,224,224
+train\defective\tv29.jpg,defective,224,224
+train\defective\tv6_aug_5.jpg,defective,224,224
+train\defective\tv32_aug_3.jpg,defective,224,224
+train\defective\tv29_aug_1.jpg,defective,224,224
+train\defective\tv1.jpg,defective,224,224
+train\defective\tv36_aug_3.jpg,defective,224,224
+train\defective\tv6_aug_4.jpg,defective,224,224
+train\defective\tv4_aug_2.jpg,defective,224,224
+train\defective\tv43_aug_4.jpg,defective,224,224
+train\defective\tv43_aug_5.jpg,defective,224,224
+train\defective\tv4_aug_5.jpg,defective,224,224
+train\defective\tv35_aug_5.jpg,defective,224,224
+train\defective\tv14_aug_4.jpg,defective,224,224
+train\defective\tv10_aug_1.jpg,defective,224,224
+train\defective\tv1_aug_4.jpg,defective,224,224
+train\defective\tv7_aug_4.jpg,defective,224,224
+train\defective\tv38_aug_1.jpg,defective,224,224
+train\defective\tv25_aug_1.jpg,defective,224,224
+train\defective\tv35_aug_4.jpg,defective,224,224
+train\defective\tv5.jpg,defective,224,224
+train\defective\tv5_aug_2.jpg,defective,224,224
+train\defective\tv4_aug_3.jpg,defective,224,224
+train\defective\tv14_aug_3.jpg,defective,224,224
+train\defective\tv9_aug_4.jpg,defective,224,224
+train\defective\tv46_aug_3.jpg,defective,224,224
+train\defective\tv29_aug_5.jpg,defective,224,224
+train\defective\tv2_aug_4.jpg,defective,224,224
+train\defective\tv34.jpg,defective,224,224
+train\defective\tv5_aug_1.jpg,defective,224,224
+train\defective\tv45_aug_5.jpg,defective,224,224
+train\defective\tv42.jpg,defective,224,224
+train\defective\tv33_aug_1.jpg,defective,224,224
+train\defective\tv27.jpg,defective,224,224
+train\defective\tv32_aug_4.jpg,defective,224,224
+train\defective\tv43_aug_1.jpg,defective,224,224
+train\defective\tv44_aug_3.jpg,defective,224,224
+train\defective\tv31_aug_4.jpg,defective,224,224
+train\defective\tv1_aug_3.jpg,defective,224,224
+train\defective\tv15_aug_4.jpg,defective,224,224
+train\defective\tv45_aug_2.jpg,defective,224,224
+train\defective\tv15_aug_5.jpg,defective,224,224
+train\defective\tv44_aug_4.jpg,defective,224,224
+train\defective\tv7_aug_3.jpg,defective,224,224
+train\defective\tv2_aug_1.jpg,defective,224,224
+train\defective\tv35_aug_3.jpg,defective,224,224
+train\defective\tv36_aug_1.jpg,defective,224,224
+train\defective\tv32.jpg,defective,224,224
+train\defective\tv18_aug_5.jpg,defective,224,224
+train\defective\tv8_aug_2.jpg,defective,224,224
+train\defective\tv3_aug_2.jpg,defective,224,224
+train\defective\tv25_aug_5.jpg,defective,224,224
+train\defective\tv22_aug_1.jpg,defective,224,224
+train\defective\tv11_aug_1.jpg,defective,224,224
+train\defective\tv41_aug_5.jpg,defective,224,224
+train\defective\tv12_aug_1.jpg,defective,224,224
+train\defective\tv22_aug_4.jpg,defective,224,224
+train\defective\tv37.jpg,defective,224,224
+train\defective\tv19_aug_1.jpg,defective,224,224
+train\defective\tv31_aug_3.jpg,defective,224,224
+train\defective\tv37_aug_1.jpg,defective,224,224
+train\defective\tv35.jpg,defective,224,224
+train\defective\tv20_aug_2.jpg,defective,224,224
+train\defective\tv40_aug_5.jpg,defective,224,224
+train\defective\tv28_aug_3.jpg,defective,224,224
+train\defective\tv40.jpg,defective,224,224
+train\defective\tv1_aug_2.jpg,defective,224,224
+train\defective\tv30_aug_3.jpg,defective,224,224
+train\defective\tv17.jpg,defective,224,224
+train\defective\tv40_aug_2.jpg,defective,224,224
+train\defective\tv33_aug_4.jpg,defective,224,224
+train\defective\tv12_aug_5.jpg,defective,224,224
+train\defective\tv35_aug_2.jpg,defective,224,224
+train\defective\tv36_aug_5.jpg,defective,224,224
+train\defective\tv37_aug_4.jpg,defective,224,224
+train\defective\tv20_aug_1.jpg,defective,224,224
+train\defective\tv36_aug_2.jpg,defective,224,224
+train\defective\tv18_aug_4.jpg,defective,224,224
+train\defective\tv23_aug_5.jpg,defective,224,224
+train\defective\tv24_aug_3.jpg,defective,224,224
+train\defective\tv16_aug_4.jpg,defective,224,224
+train\defective\tv24_aug_2.jpg,defective,224,224
+train\defective\tv34_aug_5.jpg,defective,224,224
+train\defective\tv28_aug_1.jpg,defective,224,224
+train\defective\tv4_aug_4.jpg,defective,224,224
+train\defective\tv46_aug_2.jpg,defective,224,224
+train\defective\tv14.jpg,defective,224,224
+train\defective\tv19_aug_4.jpg,defective,224,224
+train\defective\tv6.jpg,defective,224,224
+train\defective\tv21_aug_1.jpg,defective,224,224
+train\defective\tv4.jpg,defective,224,224
+train\defective\tv19_aug_3.jpg,defective,224,224
+train\defective\tv36.jpg,defective,224,224
+train\defective\tv45.jpg,defective,224,224
+train\defective\tv12_aug_4.jpg,defective,224,224
+train\defective\tv37_aug_5.jpg,defective,224,224
+train\defective\tv18.jpg,defective,224,224
+train\defective\tv32_aug_2.jpg,defective,224,224
+train\defective\tv24_aug_1.jpg,defective,224,224
+train\defective\tv34_aug_1.jpg,defective,224,224
+train\defective\tv34_aug_3.jpg,defective,224,224
+train\defective\tv42_aug_2.jpg,defective,224,224
+val\defective\tv21_aug_2.jpg,defective,224,224
+val\defective\tv31_aug_2.jpg,defective,224,224
+val\defective\tv13_aug_1.jpg,defective,224,224
+val\defective\tv24_aug_5.jpg,defective,224,224
+val\defective\tv15.jpg,defective,224,224
+val\defective\tv30_aug_4.jpg,defective,224,224
+val\defective\tv28_aug_2.jpg,defective,224,224
+val\defective\tv39.jpg,defective,224,224
+val\defective\tv11_aug_4.jpg,defective,224,224
+val\defective\tv5_aug_3.jpg,defective,224,224
+val\defective\tv20.jpg,defective,224,224
+val\defective\tv33_aug_3.jpg,defective,224,224
+val\defective\tv23_aug_3.jpg,defective,224,224
+val\defective\tv8_aug_3.jpg,defective,224,224
+val\defective\tv24.jpg,defective,224,224
+val\defective\tv13_aug_5.jpg,defective,224,224
+val\defective\tv25.jpg,defective,224,224
+val\defective\tv13_aug_4.jpg,defective,224,224
+val\defective\tv14_aug_1.jpg,defective,224,224
+val\defective\tv23_aug_1.jpg,defective,224,224
+val\defective\tv3_aug_4.jpg,defective,224,224
+val\defective\tv19.jpg,defective,224,224
+val\defective\tv16_aug_2.jpg,defective,224,224
+val\defective\tv6_aug_2.jpg,defective,224,224
+val\defective\tv23_aug_2.jpg,defective,224,224
+val\defective\tv26_aug_5.jpg,defective,224,224
+val\defective\tv37_aug_3.jpg,defective,224,224
+val\defective\tv16_aug_3.jpg,defective,224,224
+val\defective\tv41_aug_2.jpg,defective,224,224
+val\defective\tv3_aug_3.jpg,defective,224,224
+val\defective\tv10.jpg,defective,224,224
+val\defective\tv44.jpg,defective,224,224
+val\defective\tv41_aug_3.jpg,defective,224,224
+val\defective\tv9.jpg,defective,224,224
+val\defective\tv32_aug_5.jpg,defective,224,224
+val\defective\tv45_aug_1.jpg,defective,224,224
+val\defective\tv27_aug_3.jpg,defective,224,224
+val\defective\tv42_aug_4.jpg,defective,224,224
+val\defective\tv25_aug_4.jpg,defective,224,224
+val\defective\tv12.jpg,defective,224,224
+val\defective\tv7_aug_1.jpg,defective,224,224
+val\defective\tv28_aug_4.jpg,defective,224,224
+val\defective\tv27_aug_2.jpg,defective,224,224
+val\defective\tv17_aug_4.jpg,defective,224,224
+val\defective\tv12_aug_2.jpg,defective,224,224
+val\defective\tv12_aug_3.jpg,defective,224,224
+val\defective\tv43.jpg,defective,224,224
+val\defective\tv17_aug_1.jpg,defective,224,224
+val\defective\tv18_aug_3.jpg,defective,224,224
+val\defective\tv20_aug_4.jpg,defective,224,224
+val\defective\tv27_aug_5.jpg,defective,224,224
+val\defective\tv29_aug_4.jpg,defective,224,224
+val\defective\tv31_aug_1.jpg,defective,224,224
+val\defective\tv11_aug_5.jpg,defective,224,224
+val\defective\tv19_aug_2.jpg,defective,224,224
+train\good\BRAVIA 2_13.jpg,good,224,224
+train\good\A90J_12.jpg,good,224,224
+train\good\BRAVIA 7_11.jpg,good,224,224
+train\good\A95K_10.jpg,good,224,224
+train\good\A80K_9.jpg,good,224,224
+train\good\A95L_4.jpg,good,224,224
+train\good\A95L_3.jpg,good,224,224
+train\good\BRAVIA 9_18.jpg,good,224,224
+train\good\A95L_11.jpg,good,224,224
+train\good\A80J_6.jpg,good,224,224
+train\good\BRAVIA 2_12.jpg,good,224,224
+train\good\A95K_5.jpg,good,224,224
+train\good\A8G_1.jpg,good,224,224
+train\good\A8F_1.jpg,good,224,224
+train\good\BRAVIA 7_17.jpg,good,224,224
+train\good\A80K_6.jpg,good,224,224
+train\good\A90K_6.jpg,good,224,224
+train\good\A80J_1.jpg,good,224,224
+train\good\BRAVIA 7_4.jpg,good,224,224
+train\good\A80K_5.jpg,good,224,224
+train\good\A1E_16.jpg,good,224,224
+train\good\BRAVIA 9_4.jpg,good,224,224
+train\good\S20B_6.jpg,good,224,224
+train\good\A8F_15.jpg,good,224,224
+train\good\A8F_4.jpg,good,224,224
+train\good\A8G_6.jpg,good,224,224
+train\good\A80K_1.jpg,good,224,224
+train\good\A90J_9.jpg,good,224,224
+train\good\BRAVIA 7_10.jpg,good,224,224
+train\good\BRAVIA 3_13.jpg,good,224,224
+train\good\A95K_3.jpg,good,224,224
+train\good\BRAVIA 7_6.jpg,good,224,224
+train\good\A90J_2.jpg,good,224,224
+train\good\BRAVIA 7_16.jpg,good,224,224
+train\good\BRAVIA 9_15.jpg,good,224,224
+train\good\A1E_14.jpg,good,224,224
+train\good\A8H_7.jpg,good,224,224
+train\good\A90K_5.jpg,good,224,224
+train\good\BRAVIA 3_4.jpg,good,224,224
+train\good\S20B_4.jpg,good,224,224
+train\good\BRAVIA 7_2.jpg,good,224,224
+train\good\A90K_10.jpg,good,224,224
+train\good\A8F_12.jpg,good,224,224
+train\good\A90J_15.jpg,good,224,224
+train\good\BRAVIA 2_4.jpg,good,224,224
+train\good\A8G_2.jpg,good,224,224
+train\good\A8H_11.jpg,good,224,224
+train\good\A80J_9.jpg,good,224,224
+train\good\A8G_5.jpg,good,224,224
+train\good\A90J_3.jpg,good,224,224
+train\good\A95L_7.jpg,good,224,224
+train\good\A80J_3.jpg,good,224,224
+train\good\A80J_17.jpg,good,224,224
+train\good\A95K_16.jpg,good,224,224
+train\good\A8F_2.jpg,good,224,224
+train\good\A90K_1.jpg,good,224,224
+train\good\A1E_2.jpg,good,224,224
+train\good\A90J_19.jpg,good,224,224
+train\good\BRAVIA 3_5.jpg,good,224,224
+train\good\A95L_16.jpg,good,224,224
+train\good\A90K_9.jpg,good,224,224
+train\good\BRAVIA 9_13.jpg,good,224,224
+train\good\S20B_2.jpg,good,224,224
+train\good\A80J_11.jpg,good,224,224
+train\good\A95L_14.jpg,good,224,224
+train\good\BRAVIA 9_9.jpg,good,224,224
+train\good\A95K_15.jpg,good,224,224
+train\good\A90J_10.jpg,good,224,224
+train\good\A80J_7.jpg,good,224,224
+train\good\A8F_3.jpg,good,224,224
+train\good\A8G_7.jpg,good,224,224
+train\good\BRAVIA 2_1.jpg,good,224,224
+train\good\BRAVIA 2_6.jpg,good,224,224
+train\good\A8G_4.jpg,good,224,224
+train\good\A95K_8.jpg,good,224,224
+train\good\A95K_4.jpg,good,224,224
+train\good\A90J_4.jpg,good,224,224
+train\good\A80K_8.jpg,good,224,224
+train\good\A90J_8.jpg,good,224,224
+train\good\A95K_17.jpg,good,224,224
+train\good\BRAVIA 7_1.jpg,good,224,224
+train\good\BRAVIA 9_3.jpg,good,224,224
+train\good\A95L_5.jpg,good,224,224
+train\good\A95K_14.jpg,good,224,224
+train\good\A1E_13.jpg,good,224,224
+train\good\A1E_6.jpg,good,224,224
+train\good\A95K_7.jpg,good,224,224
+train\good\A90J_13.jpg,good,224,224
+train\good\A8F_5.jpg,good,224,224
+train\good\A95K_1.jpg,good,224,224
+train\good\BRAVIA 9_17.jpg,good,224,224
+train\good\A80J_14.jpg,good,224,224
+train\good\A8H_2.jpg,good,224,224
+train\good\BRAVIA 9_14.jpg,good,224,224
+train\good\BRAVIA 2_2.jpg,good,224,224
+train\good\A95L_13.jpg,good,224,224
+train\good\A95K_19.jpg,good,224,224
+train\good\A95K_12.jpg,good,224,224
+train\good\A80K_7.jpg,good,224,224
+train\good\A8F_13.jpg,good,224,224
+train\good\BRAVIA 3_6.jpg,good,224,224
+train\good\A90J_6.jpg,good,224,224
+train\good\BRAVIA 2_10.jpg,good,224,224
+train\good\BRAVIA 9_1.jpg,good,224,224
+train\good\A95K_11.jpg,good,224,224
+train\good\A8H_8.jpg,good,224,224
+train\good\BRAVIA 9_5.jpg,good,224,224
+train\good\A90K_7.jpg,good,224,224
+train\good\A1E_18.jpg,good,224,224
+train\good\BRAVIA 2_7.jpg,good,224,224
+train\good\A90K_16.jpg,good,224,224
+train\good\A8F_11.jpg,good,224,224
+train\good\A90K_13.jpg,good,224,224
+train\good\BRAVIA 7_12.jpg,good,224,224
+train\good\A8H_4.jpg,good,224,224
+train\good\A8F_10.jpg,good,224,224
+train\good\A95L_9.jpg,good,224,224
+train\good\A95K_13.jpg,good,224,224
+train\good\BRAVIA 2_8.jpg,good,224,224
+train\good\A90K_4.jpg,good,224,224
+train\good\A1E_5.jpg,good,224,224
+train\good\S20B_3.jpg,good,224,224
+train\good\BRAVIA 7_5.jpg,good,224,224
+train\good\A1E_8.jpg,good,224,224
+train\good\A90J_5.jpg,good,224,224
+train\good\BRAVIA 3_8.jpg,good,224,224
+train\good\A1E_4.jpg,good,224,224
+train\good\A8F_7.jpg,good,224,224
+val\good\BRAVIA 3_7.jpg,good,224,224
+val\good\BRAVIA 3_14.jpg,good,224,224
+val\good\S20B_7.jpg,good,224,224
+val\good\BRAVIA 7_15.jpg,good,224,224
+val\good\A90K_8.jpg,good,224,224
+val\good\BRAVIA 9_19.jpg,good,224,224
+val\good\A80J_12.jpg,good,224,224
+val\good\A90J_1.jpg,good,224,224
+val\good\A90K_3.jpg,good,224,224
+val\good\A8H_1.jpg,good,224,224
+val\good\A8F_6.jpg,good,224,224
+val\good\BRAVIA 9_7.jpg,good,224,224
+val\good\A95L_6.jpg,good,224,224
+val\good\A90K_14.jpg,good,224,224
+val\good\BRAVIA 2_3.jpg,good,224,224
+val\good\A90J_7.jpg,good,224,224
+val\good\A95L_12.jpg,good,224,224
+val\good\A1E_10.jpg,good,224,224
+val\good\A95L_10.jpg,good,224,224
+val\good\S20B_1.jpg,good,224,224
+val\good\A80J_13.jpg,good,224,224
+val\good\A95L_15.jpg,good,224,224
+val\good\A8H_9.jpg,good,224,224
+val\good\BRAVIA 3_2.jpg,good,224,224
+val\good\BRAVIA 3_3.jpg,good,224,224
+val\good\A95L_18.jpg,good,224,224
+val\good\A8G_10.jpg,good,224,224
+val\good\A90J_18.jpg,good,224,224
+val\good\A80K_2.jpg,good,224,224
+val\good\A1E_15.jpg,good,224,224
+val\good\BRAVIA 7_3.jpg,good,224,224
+val\good\A80J_10.jpg,good,224,224
